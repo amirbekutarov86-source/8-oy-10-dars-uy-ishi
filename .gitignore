@@ -1,0 +1,13 @@
+/dist
+/node_modules
+/build
+*.tsbuildinfo
+.env.local
+.DS_Store
+npm-debug.log*
+
+# yuklangan fayllar (papka tuzilmasi saqlanadi)
+/uploads/*
+!/uploads/.gitkeep
+/uploads/avatars/*
+!/uploads/avatars/.gitkeep
